@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Media.Api/Media.Api.csproj" />
+    <Project Path="src/Media.Core/Media.Core.csproj" />
+    <Project Path="src/Media.Infrastructure/Media.Infrastructure.csproj" />
+    <Project Path="src/Media.Worker/Media.Worker.csproj" />
+  </Folder>
+</Solution>
